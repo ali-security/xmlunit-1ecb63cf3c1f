@@ -13,6 +13,7 @@
 */
 package org.xmlunit.matchers;
 
+import org.junit.Ignore;
 import org.junit.Rule;
 import org.junit.Test;
 import org.junit.rules.ExpectedException;
@@ -79,6 +80,7 @@ public class ValidationMatcherTest {
     }
 
     @Test
+    @Ignore("network: BookXsdGenerated.xml's schemaLocation http://www.xmlunit.org/test-support/Book.xsd now 301-redirects to https, which the JDK schema loader does not follow")
     public void shouldSuccessfullyValidateInstanceWithoutExplicitSchemaSource() {
         try {
             Class.forName("java.nio.file.FileSystem");
